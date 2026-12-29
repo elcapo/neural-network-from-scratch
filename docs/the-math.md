@@ -210,7 +210,7 @@ $$
 \frac{\partial \mathcal{L}}{\partial \mathbf{W}_o} = \frac{\partial \mathcal{L}}{\partial \mathbf{Z}_o} \frac{\partial \mathbf{Z}_o}{\partial \mathbf{W}_o}
 $$
 
-We need $\frac{\partial \mathbf{Z}_o}{\partial \mathbf{W}_o}$. The element $(\mathbf{Z}_o)_{ij}$ depends on $(\mathbf{W}_o)_{ik}$ through $(\mathbf{W}_o)_{ik} \cdot (\mathbf{A}_h)_{kj}$, so the partial derivative is simply $(\mathbf{A}_h)^T_{jk} = (\mathbf{A}_h^T)_{kj}$.
+We need $\frac{\partial \mathbf{Z}_o}{\partial \mathbf{W}_o}$. The element $`(\mathbf{Z}_o)_{ij}`$ depends on $`(\mathbf{W}_o)_{ik}`$ through $`(\mathbf{W}_o)_{ik} \cdot (\mathbf{A}_h)_{kj}`$, so the partial derivative is simply $`(\mathbf{A}_h)^T_{jk} = (\mathbf{A}_h^T)_{kj}`$.
 
 Using the standard matrix derivative result:
 
